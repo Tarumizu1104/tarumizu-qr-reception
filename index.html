@@ -122,6 +122,11 @@ console.log("QR読み取り成功（文字数）:", code.data.length);
 
       requestAnimationFrame(scan);
     }
+
+window.addEventListener("load", function() {
+  document.getElementById("start").click();
+});
+
   </script>
 </body>
 </html>
