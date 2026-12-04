@@ -107,6 +107,14 @@
             lastTime = now;
             
 result.textContent = "QRコードを読み取りました。生徒情報を確認してください";
+
+scanning = false;
+video.srcObject.getTracks().forEach(track => track.stop());
+
+window.location.href =
+  "https://script.google.com/macros/s/AKfycbyEeGraxLMoJA_4KmJa8UDwJuo1myTh2-nG57vA7k6Inw6_JKvDIEmCxsibkBmaCJ67/exec#qr=" +
+  encodeURIComponent(code.data.trim());
+
 console.log("QR読み取り成功（文字数）:", code.data.length);
           }
         }
